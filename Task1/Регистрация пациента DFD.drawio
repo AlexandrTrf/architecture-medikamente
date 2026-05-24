@@ -1,0 +1,162 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram name="Страница-1" id="1j1UIwM_oe2yg8ipwPlU">
+    <mxGraphModel dx="1042" dy="626" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="93Q2LntuvecuQ6lckLoe-78" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;startFill=0;" target="93Q2LntuvecuQ6lckLoe-87" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="512" y="223" />
+              <mxPoint x="512" y="223" />
+            </Array>
+            <mxPoint x="447.78999999999996" y="223" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-79" connectable="0" parent="93Q2LntuvecuQ6lckLoe-78" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Данные пациента&lt;br&gt;[PII, PHI]" vertex="1">
+          <mxGeometry relative="1" x="-0.643" as="geometry">
+            <mxPoint x="38" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-80" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;fillColor=#d5e8d4;strokeColor=#82b366;" value="Регистрация&amp;nbsp;&lt;br&gt;пациента" vertex="1">
+          <mxGeometry height="110" width="110" x="343.78999999999996" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-81" edge="1" parent="1" source="93Q2LntuvecuQ6lckLoe-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1.019;exitY=0.139;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="188" y="233" as="sourcePoint" />
+            <mxPoint x="343.78999999999996" y="233" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-82" connectable="0" parent="93Q2LntuvecuQ6lckLoe-81" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Данные для &lt;br&gt;регистрации [PII, PHI]" vertex="1">
+          <mxGeometry relative="1" x="-0.5158" y="1" as="geometry">
+            <mxPoint x="42" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-83" parent="1" style="html=1;dashed=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Пациент" vertex="1">
+          <mxGeometry height="50" width="100" x="60" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-84" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.998;entryY=0.802;entryDx=0;entryDy=0;entryPerimeter=0;" target="93Q2LntuvecuQ6lckLoe-83" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="344" y="265" as="sourcePoint" />
+            <mxPoint x="160" y="262.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-85" connectable="0" parent="93Q2LntuvecuQ6lckLoe-84" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Договор [PII]" vertex="1">
+          <mxGeometry relative="1" x="0.0283" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-86" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="74" width="114" x="598" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-87" parent="93Q2LntuvecuQ6lckLoe-86" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=left;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="D3" vertex="1">
+          <mxGeometry height="30" width="100" x="-6" y="37" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-88" parent="93Q2LntuvecuQ6lckLoe-86" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Хранилище&amp;nbsp;&lt;br&gt;данных о пациентах (PII, PHI)" vertex="1">
+          <mxGeometry height="30" width="60" x="14" y="-7" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-89" parent="93Q2LntuvecuQ6lckLoe-86" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="[6]" vertex="1">
+          <mxGeometry height="30" width="40" x="74" y="-7" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-90" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="74" width="100" x="591" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-91" parent="93Q2LntuvecuQ6lckLoe-90" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.dataStoreID;align=left;spacingLeft=3;points=[[0,0],[0.5,0],[1,0],[0,0.5],[1,0.5],[0,1],[0.5,1],[1,1]];fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="D4" vertex="1">
+          <mxGeometry height="30" width="100" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-92" parent="93Q2LntuvecuQ6lckLoe-90" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1C Бухгалтерия (PII)" vertex="1">
+          <mxGeometry height="30" width="60" x="20" y="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-93" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="591" y="275" />
+            </Array>
+            <mxPoint x="448" y="275" as="sourcePoint" />
+            <mxPoint x="591" y="275" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-94" connectable="0" parent="93Q2LntuvecuQ6lckLoe-93" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Данные клиента&lt;br&gt;[PII]" vertex="1">
+          <mxGeometry relative="1" x="-0.3418" as="geometry">
+            <mxPoint x="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-95" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;b&gt;DFD Level 0 — Регистрация пациента&amp;nbsp;&lt;/b&gt;&lt;b&gt;(с аннотациями безопасности)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="420" x="228" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-96" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="[1]" vertex="1">
+          <mxGeometry height="30" width="40" x="298" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-97" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="[2]" vertex="1">
+          <mxGeometry height="30" width="40" x="298" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-98" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="[4]" vertex="1">
+          <mxGeometry height="30" width="40" x="551" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-99" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="[5]" vertex="1">
+          <mxGeometry height="30" width="40" x="551" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-100" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="[7]" vertex="1">
+          <mxGeometry height="30" width="40" x="672" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-101" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="[1]" vertex="1">
+          <mxGeometry height="30" width="40" x="60" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-102" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font face=&quot;Courier New&quot;&gt;Данные сообщаются устно администратору регистратуры&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="240" x="90" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-103" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="40" width="270" x="60" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-104" parent="93Q2LntuvecuQ6lckLoe-103" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="[2]" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-105" parent="93Q2LntuvecuQ6lckLoe-103" style="text;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font face=&quot;Courier New&quot;&gt;Бумажная копия договора передается лично&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="240" x="30" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-106" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="40" width="230" x="60" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-107" parent="93Q2LntuvecuQ6lckLoe-106" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="[3]" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-108" parent="93Q2LntuvecuQ6lckLoe-106" style="text;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;&lt;font&gt;RBAC: role:reception, audit&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="204.44444444444443" x="25.555555555555554" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-109" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="60" width="260" x="60" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-110" parent="93Q2LntuvecuQ6lckLoe-109" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="[4]" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-111" parent="93Q2LntuvecuQ6lckLoe-109" style="text;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;color: rgb(51, 51, 51); font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;&lt;span style=&quot;font-size: 11px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;PII-&amp;gt;TOKENIZE&lt;/span&gt;, PHI: encrypt in transit (TLS),&amp;nbsp;&lt;/span&gt;&lt;br style=&quot;color: rgb(51, 51, 51); font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;&lt;span style=&quot;color: rgb(51, 51, 51); font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;аудит&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="234.44" x="25.56" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-112" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="[3]" vertex="1">
+          <mxGeometry height="30" width="40" x="378.78999999999996" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-113" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="120" width="283.04347826086956" x="388" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-114" parent="93Q2LntuvecuQ6lckLoe-113" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="[5]" vertex="1">
+          <mxGeometry height="30" width="40" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-115" parent="93Q2LntuvecuQ6lckLoe-113" style="text;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-family: &amp;quot;Courier New&amp;quot;; font-size: 11px;&quot;&gt;PII-&amp;gt;TOKENIZE: StarVault&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="234.44" x="25.56" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-116" parent="93Q2LntuvecuQ6lckLoe-113" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="[6]" vertex="1">
+          <mxGeometry height="30" width="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-117" parent="93Q2LntuvecuQ6lckLoe-113" style="text;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font&gt;&lt;span style=&quot;color: rgb(51, 51, 51); font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;PII: токены, PHI: encrypt at rest,&lt;/span&gt;&lt;br style=&quot;color: rgb(51, 51, 51); font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;&lt;span style=&quot;color: rgb(51, 51, 51); font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;аудит&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="248.59304347826088" x="34.45043478260868" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-118" parent="93Q2LntuvecuQ6lckLoe-113" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="[7]" vertex="1">
+          <mxGeometry height="30" width="40" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="93Q2LntuvecuQ6lckLoe-119" parent="93Q2LntuvecuQ6lckLoe-113" style="text;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font&gt;&lt;span style=&quot;color: rgb(51, 51, 51); font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;PII: токены&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="248.59304347826088" x="34.45043478260868" y="66" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
